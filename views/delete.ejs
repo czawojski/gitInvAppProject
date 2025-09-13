@@ -1,0 +1,17 @@
+<html>
+  <head>
+    <title>Laila's Modshop</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <nav><%- include('navbar', {links: links}) %></nav>
+    <div class="formarea">
+      <h2>Delete an item</h2>
+      <form method="POST" action="/delete">
+        <label for="itemDel">Name of item:</label><br>
+        <input type="text" id="itemDel" name="itemDel" value=""><br><br>
+        <input type="submit" value="Submit">
+      </form>
+    </div>
+</body>
+</html>
